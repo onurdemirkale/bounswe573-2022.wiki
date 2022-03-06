@@ -8,6 +8,10 @@ This wiki provides a place in this repository to document the findings and lesso
 
 ## Research
 
+1. What is Git?
+
+Git is a version management system, which is used for controlling and tracking code changes over time. GitHub is currently most popular repository hosting platform.
+
 ## Weekly Progress
 
 ### Week 1 (1.03.2022 - 8.03.2022)
