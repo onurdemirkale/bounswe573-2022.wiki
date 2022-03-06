@@ -11,7 +11,7 @@ This wiki provides a place in this repository to document the findings and lesso
 ## Weekly Progress
 
 # Week 1 (1.03.2022 - 8.03.2022)
-*Task: 
+* Task: 
 * >Create a GitHub repository and utilize several of its functionalities.
 * >Study Git version management system.
 * >Document findings and lessons learned.
