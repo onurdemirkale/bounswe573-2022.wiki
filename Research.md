@@ -14,7 +14,7 @@ GitHub is currently most popular Git repository hosting platform. Hosting is don
 
 * `git commit` is used to capture a snapshot of the staged changes of a Git repository. 
 
-3. How to get data out of Wikidata API?
+# 3. How to get data out of Wikidata API?
 
 The data stored on WikiData can be accessed through persistent URIs by appending the ID of the item on top of the URI 'http://www.wikidata.org/entity/{item-name}'. To access the data in a format of our choosing we can also extend the URL with an extension suffix that indicates the format of or item. Such as 'http://www.wikidata.org/entity/{item-name}.json'
 
