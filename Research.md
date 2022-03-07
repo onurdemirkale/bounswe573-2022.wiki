@@ -12,7 +12,9 @@ GitHub is currently most popular Git repository hosting platform. Hosting is don
 
 ### 3. Basic Git commands:
 
-* `git commit` is used to capture a snapshot of the staged changes of a Git repository. 
+* `git add` adds a change made in the working directory to the staging area. 
+
+* `git commit` is used to capture a snapshot of the staged changes in the staging area of a Git repository. 
 
 # 3. How to get data out of Wikidata API?
 
