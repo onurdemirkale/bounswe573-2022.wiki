@@ -4,7 +4,7 @@
 
 ### 1. What is Git?
 
-Git is a version management system, which is used for controlling and tracking code changes over time. Git is also free, open source and distributed. Distributed means that everyone has a copy of their development history.
+Git is a version management system, which is used for controlling and tracking code changes over time. Git is also free, open source and distributed. Distributed means that everyone has a copy of their development history. Git uses tree data structures and hashes under the hood to provide its functionality.
 
 ### 2. What is GitHub?
 
@@ -24,9 +24,17 @@ GitHub is currently most popular Git repository hosting platform. Hosting is don
 
 * `git branch` lists all the branches in the project repository.
 
-### 4. Git Branches
+* `git merge` is used to integrate the forks made by a branch back together into a single branch. 
 
-& Git branches are effectively a pointer to a snapshot of your changes
+### 4. Git Branches & HEAD
+
+A Git branch is a pointer to a commit in simple terms. The default branch of a Git repository is master and every time a commit is made, this pointer moves forward. 
+
+We can create a new branch which represents an independent  line of development. Whenever we make commits on this new branch, the commits are recorded in the history of this branch, which can be accessed using the `git log` command, and commits on this branch result on a fork.
+
+To keep track of the branch that we are on, Git uses the pointer called HEAD. Whenever we use the `git checkout` command, this pointer moves on to the latest commit on the branch we are on.
+
+`git checkout` can be used to switch to a commit as well on a branch. If switch to a commit on a branch, the HEAD is said to become detached. 
 
 ### 5. How to get data out of Wikidata API?
 
