@@ -10,7 +10,9 @@ Git is a version management system, which is used for controlling and tracking c
 
 GitHub is currently most popular Git repository hosting platform. Hosting is done over Cloud.
 
+3. Basic Git commands:
 
+** `git commit` is used to capture a snapshot of the staged changes of a Git repository. 
 
 3. How to get data out of Wikidata API?
 
