@@ -9,7 +9,7 @@
 ***
 
 * Task: Study Git version management system and note findings
-* Duration: 2 hours
+* Duration: Work in progress
 * Type of work: Study
 
 ***
