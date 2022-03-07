@@ -1,18 +1,18 @@
-### Research
+# Research
 
 ## Week 1 (01.03.2022 - 08.03.2022)
 
-1. What is Git?
+### 1. What is Git?
 
 Git is a version management system, which is used for controlling and tracking code changes over time. Git is also free, open source and distributed. Distributed means that everyone has a copy of their development history.
 
-2. What is GitHub?
+### 2. What is GitHub?
 
 GitHub is currently most popular Git repository hosting platform. Hosting is done over Cloud.
 
-3. Basic Git commands:
+### 3. Basic Git commands:
 
-** `git commit` is used to capture a snapshot of the staged changes of a Git repository. 
+* `git commit` is used to capture a snapshot of the staged changes of a Git repository. 
 
 3. How to get data out of Wikidata API?
 
