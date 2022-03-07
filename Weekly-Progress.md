@@ -6,9 +6,13 @@
 * Duration: 30 minutes
 * Type of work: Implementation
 
+***
+
 * Task: Study Git version management system and note findings
 * Duration: 2 hours
 * Type of work: Study
+
+***
 
 * Task: Examine WikIData API and note findings
 * Duration: 30 minutes
