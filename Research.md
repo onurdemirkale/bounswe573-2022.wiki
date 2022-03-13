@@ -41,3 +41,54 @@ To keep track of the branch that we are on, Git uses the pointer called HEAD. Wh
 The data stored on WikiData can be accessed through persistent URIs by appending the ID of the item on top of the URI 'http://www.wikidata.org/entity/{item-name}'. To access the data in a format of our choosing we can also extend the URL with an extension suffix that indicates the format of or item. Such as 'http://www.wikidata.org/entity/{item-name}.json'
 
 Although accessing items through persistent URIs are useful, its use cases are limited. To perform complex queries and extract any kind of data, WikiData SPARQL endpoint can be used. For simple use cases, WikiData provides a GUI (https://query.wikidata.org) to perform queries, however for use cases related applications, the REST API endpoint can be used ( https://query.wikidata.org/bigdata/namespace/wdq/sparql?query={SPARQL}). More information on how to use this endpoint can be found in the following link (https://github.com/blazegraph/database/wiki/REST_API#query). 
+
+## Week 2 (08.03.2022 - 15.03.2022)
+
+### Information dump on the Django framework
+
+* manage.py which is located inside the root directory is an automatically created command-line utility that lets us interact with the created Django project.  
+
+* To start a lightweight development server, the following command can be run ‘python3 manage.py runserver’. (Note: Due to my local settings, i have to specify the Python of version i am running. I have multiple versions of Python installed.) 
+
+* To specify a specific port to run the development server on, we can specify the port number following the runserver command, such as: ‘python3 manage.py runserver PORT_NUMBER’ 
+
+* The Databases object inside settings.py file can be edited to accommodate a Postgres server. When the port and the name of the database is specified, Django automatically establishes connection. 
+
+* A simple Django application can be created using the ‘startapp’ command. When an application is created through this command, the basic directory structure of an app is automatically generated.  
+
+* The views.py file of an application needs to be mapped to an URL so that it can be called, which can be done by creating an urls.py file in the application folder and mapping the views using the path() function. However mapping the views by themselves inside the application folder are not enough, urls.py file inside the root folder also has to be edited to include the mapped urls using the include() function. 
+
+* Django comes with a default set of installed Django applications, such as authentication system, session framework and messaging framework which might be used to shorten development life cycle. 
+
+* To include created applications in our Django project, it is necessary that we edit the INSTALLED_APPS in the settings.py to include our application. 
+
+* Django ‘migrate’ command can be used to create any necessary database tables according to the database settings provided inside the settings.py file. 
+
+* In Django, a model contains information related to the data that we will store in our database. A model has several variables which are instances of the class ‘Field’.  Instance type of the class ‘Field’ can be specified for the related type of data. Django uses these models to create database schemas and create an API to establish access to these models. 
+
+* When creating a model in Django, the  __str__() method should be added to our models so that we can receive an interactive prompt and the objects representation can be used later on, such as when using the Django’s built-in admin application. 
+
+* ‘makemigrations’ command is to store changes made to our model as a migration. Django uses these migrations to store the changes made to our model. The ‘sqlmigrate’ can be used to take these migrations and return their SQL, this command does not run the migration, it simply prints the required SQL by Django. In production environments, this could be used by database administrators who would require the SQL script to note the changes. 
+
+* By using the ‘migrate’ command, we can synchronize the changes made to our models with the schema in the database after making migrations. 
+
+* To simplify, when making a model change in Django, the following steps have to be: 
+1. Edit the models located inside 
+2. Run the command ‘makemigrations’ to create migrations for the changes 
+3. Run the command ‘migrate’  to apply the migrations against the schemas in the database.
+
+* Python shell can be invoked using the command ‘python3 manage.py shell’. The shell can be used the explore the database API. 
+
+* In the Python shell, the database API can be called using the following commands:
+** ‘from application-name.models import’ to import the models of a created applications.
+** ‘Object-name’.objects.all() to return all of the objects stored in the database.
+** variable-name = Object-name() to create an object with the model specified to our database as a schema and store it in a variable.
+** variable-name.save() to save the object in the database.
+** variable-name.id to return to the id of the object. 
+
+* It is a common good practice in Django to add __str__() method to models, so that the representation of the object stored in the database can be accessed later on. 
+
+* A superuser for the Django admin framework can be created using the command ‘python3 manage.py createsuperuser’. 
+
+* It is possible to use the Django admin framework  to make a model modifiable through the admin page. The admin.py file of the application can be edited to include a model. The admin framework automatically generates a form from the specified model.
+
