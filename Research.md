@@ -73,18 +73,18 @@ Although accessing items through persistent URIs are useful, its use cases are l
 * By using the ‘migrate’ command, we can synchronize the changes made to our models with the schema in the database after making migrations. 
 
 * To simplify, when making a model change in Django, the following steps have to be: 
-1. Edit the models located inside 
-2. Run the command ‘makemigrations’ to create migrations for the changes 
-3. Run the command ‘migrate’  to apply the migrations against the schemas in the database.
+> Edit the models located inside 
+> Run the command ‘makemigrations’ to create migrations for the changes 
+> Run the command ‘migrate’  to apply the migrations against the schemas in the database.
 
 * Python shell can be invoked using the command ‘python3 manage.py shell’. The shell can be used the explore the database API. 
 
 * In the Python shell, the database API can be called using the following commands:
-** ‘from application-name.models import’ to import the models of a created applications.
-** ‘Object-name’.objects.all() to return all of the objects stored in the database.
-** variable-name = Object-name() to create an object with the model specified to our database as a schema and store it in a variable.
-** variable-name.save() to save the object in the database.
-** variable-name.id to return to the id of the object. 
+> ‘from application-name.models import’ to import the models of a created applications.
+> ‘Object-name’.objects.all() to return all of the objects stored in the database.
+> variable-name = Object-name() to create an object with the model specified to our database as a schema and store it in a variable.
+> variable-name.save() to save the object in the database.
+> variable-name.id to return to the id of the object. 
 
 * It is a common good practice in Django to add __str__() method to models, so that the representation of the object stored in the database can be accessed later on. 
 
