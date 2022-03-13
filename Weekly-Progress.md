@@ -17,3 +17,9 @@
 * Task: Examine WikIData API and note findings
 * Duration: 30 minutes
 * Type of work: Research
+
+## Week 2 (08.03.2022 - 15.03.2022)
+
+* Task: Create a simple Django application following the official Django documentation
+* Duration: 8 hours
+* Type of work: Development
