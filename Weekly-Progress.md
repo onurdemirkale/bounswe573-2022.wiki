@@ -31,3 +31,7 @@
 * Type of work: Requirements elicitation
 
 ## Week 4 (22.03.2022 - 27.03.2022)
+
+* Task: Derived requirements and mock-ups
+* Duration: 2 hours
+* Type of work: Requirements engineering
