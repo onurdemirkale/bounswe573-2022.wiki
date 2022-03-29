@@ -1,6 +1,6 @@
 # Weekly Progress
 
-## Week 1 (1.03.2022 - 8.03.2022)
+## Week 1 (01.03.2022 - 08.03.2022)
 
 * Task: Learn more about GitHub repository and perform customizations
 * Duration: 30 minutes
@@ -30,7 +30,7 @@
 * Duration: 1 hour
 * Type of work: Requirements elicitation
 
-## Week 4 (22.03.2022 - 27.03.2022)
+## Week 4 (22.03.2022 - 29.03.2022)
 
 * Task: Derived requirements and mock-ups
 * Duration: 2 hours
