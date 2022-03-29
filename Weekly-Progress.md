@@ -23,3 +23,11 @@
 * Task: Create a simple Django application following the official Django documentation
 * Duration: 8 hours
 * Type of work: Development
+
+## Week 3 (15.03.2022 - 22.03.2022)
+
+* Task: Prepared requirements questions
+* Duration: 1 hour
+* Type of work: Requirements elicitation
+
+## Week 4 (22.03.2022 - 27.03.2022)
