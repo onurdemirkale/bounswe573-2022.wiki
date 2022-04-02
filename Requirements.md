@@ -10,22 +10,21 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 * A signed in user shall be able to search for learning spaces by typing in keywords to the search bar. 
 * A signed in user shall be able to search for topics by typing in keywords to the search bar. 
 * When a signed in user performs a search, the search results shall be displayed in a new window.
-## 3.3 Profile
-* A signed in user shall be able to edit their profile to display their interests and background. 
-* An existing user shall be able to reset their password following directions in the login page.
-## 3.4 Learning Feed
+## 3.3 Learning Feed
 * A signed in user shall be able to view their learning feed in the home page. 
 * The learning feed shall display recent topics based on the users subscribed learning spaces.
-## 3.5 Explore Page
+## 3.4 Explore Page
 * The explore page shall display learning spaces based on the users interests defined in their profile.
-## 3.6 Navigation Bar
+## 3.5 Navigation Bar
 * A signed in user shall be able to view their subscribed learning spaces by clicking the ‘My Learning Spaces’ button. 
 * A signed in user shall be able to view learning spaces matching their interests by clicking the ‘Explore’ button.  
 * A signed in user shall be returned to the home page after clicking on ‘Co-Learn’ icon.
-## 3.7 User Menu
+## 3.6 User Menu
 * A signed in user shall be able to browse the user menu by clicking the three lines on the top right corner. 
-* The user menu shall display options to navigate to the user profile, chats, settings, help and log out when clicked.
-## 3.8 Learning Spaces
+* The user menu shall display the option to navigate to the user profile.
+* The user menu shall display the option to navigate to the chats of the user.
+, chats, settings, help and log out when clicked.
+## 3.7 Learning Spaces
 * A learning space shall display an overview of the learning space.  
 * A learning space shall display a button to subscribe/unsubscribe to a learning space near its title. 
 * A learning space shall display a prequisites list, demonstrating the learning requirements for the learning space. 
@@ -34,7 +33,7 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 * A learning space shall display a list of active users that are currently visiting the learning space. 
 * A learning space shall display a button near the active users to start a chat.
 * A learning space shall display a list of related learning spaces, which are determined by the keywords used during the creation of learning spaces.
-## 3.9 Topics
+## 3.8 Topics
 * When creating a topic, a user shall be able to chose between creating a forum post and creating a topic. 
 * A forum post shall display an input for a title during creation. 
 * A forum post shall display an input for content during creation. 
@@ -51,9 +50,11 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 * A quiz shall display a button to publish quiz during creation. 
 * When a publish quiz button is clicked, if there are no two answers for every question, the application shall display an error. 
 * When a publish quiz button is clicked, if there are no titles for every question, the application shall display an error.
-## 3.10 Chats
-## 3.11 User Profiles
-## 3.12 Reports
+## 3.9 Chats
+## 3.10 User Profiles
+* A signed in user shall be able to edit their profile to display their interests and background. 
+* An existing user shall be able to reset their password following directions in the login page.
+## 3.11 Reports
 * A user shall be able to report the contents of a learning space if they find it offensive or off-topic. 
 * An administrator shall be able to view the reports made by users. 
 # 4.0 Non-Functional Requirements
