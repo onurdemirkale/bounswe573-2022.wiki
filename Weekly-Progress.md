@@ -35,3 +35,13 @@
 * Task: Derived requirements and mock-ups
 * Duration: 2 hours
 * Type of work: Requirements engineering
+
+## Week 5 (29.03.2022 - 03.04.2022)
+
+* Task: Revise and update mockups
+* Duration: 3 hours
+* Type of work: Requirements engineering
+
+* Task: Revise and update requirements
+* Duration: 2 hours
+* Type of work: Requirements engineering
