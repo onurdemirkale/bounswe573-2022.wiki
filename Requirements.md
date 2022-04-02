@@ -21,9 +21,11 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 * A signed in user shall be returned to the home page after clicking on ‘Co-Learn’ icon.
 ## 3.6 User Menu
 * A signed in user shall be able to browse the user menu by clicking the three lines on the top right corner. 
-* The user menu shall display the option to navigate to the user profile.
-* The user menu shall display the option to navigate to the chats of the user.
-, chats, settings, help and log out when clicked.
+* The user menu shall display a button to navigate to the user profile.
+* The user menu shall display a button to navigate to the chats of the user.
+* The user menu shall display a button to navigate to the settings of the user.
+* The user menu shall display a button to navigate to the help page.
+* The user menu shall display a button to log out.
 ## 3.7 Learning Spaces
 * A learning space shall display an overview of the learning space.  
 * A learning space shall display a button to subscribe/unsubscribe to a learning space near its title. 
