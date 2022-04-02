@@ -32,6 +32,7 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 * A learning space shall display a list of topics created inside the learning space in a sorted order by date. 
 * A learning space shall display a button to create a topic. 
 * A learning space shall display a list of active users that are currently visiting the learning space. 
+* A learning space shall display a button near the active users to start a chat.
 * A learning space shall display a list of related learning spaces, which are determined by the keywords used during the creation of learning spaces.
 ## 3.9 Topics
 * When creating a topic, a user shall be able to chose between creating a forum post and creating a topic. 
