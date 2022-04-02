@@ -1,16 +1,16 @@
 # 1.0 Introduction
 Co-Learn is a platform for people who get a thrill from learning and love to share a knowledge. The purpose of Co-Learn is to create an environment for learning for the sake of learning.
 # 2.0 Glossary
-* Unsigned User 
-* Existing User 
-* Learning Feed 
-* Learning Space 
-* Search Bar 
+* Unsigned User : A user that has not been authenticated.
+* Existing User : A user that has been authenticated.
+* Learning Space : A page that displays content and tools to learn and teach about a specific subject relevant to that learning space.
+* Topics : A forum post or a quiz that can be created inside a learning space.
+* Learning Feed : A feed that displays the recent activity in the learning spaces that the user has subscribed to.
+* Explore Page : A page that lists learning spaces in a sorted manner depending on the interests of the user defined in their profile.
+* Navigation Bar : A bar located on top of the web application that includes search bar, shortcut to explore page, shortcut to learning spaces and a user menu.
+* Search Bar: An input bar that accepts keywords to perform searches for learning spaces and topics.
+* User Menu : A dropdown list that allows redirection to content such as the user profile, chats, settings, help page and a log out button.
 * User Profile 
-* Explore Page 
-* Navigation Bar 
-* User Menu 
-* Topics 
 * Chats
 # 3.0 Functional Requirements
 ## 3.1 Sign Up, Sign In
