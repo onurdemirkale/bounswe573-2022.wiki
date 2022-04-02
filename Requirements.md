@@ -64,10 +64,22 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 * When a publish quiz button is clicked, if there are no two answers for every question, the application shall display an error. 
 * When a publish quiz button is clicked, if there are no titles for every question, the application shall display an error.
 ## 3.9 Chats
+* A signed in user shall be able to view incoming messages from the correspondent user in real time.
+* A signed in user shall be able to type an input and send a message to the correspondent user in real time by clicking the send button. 
 ## 3.10 User Profiles
-* A signed in user shall be able to edit their profile to display their interests and background. 
+* A signed in user shall be able to view their profile.
+* A signed in user shall be able to view others profile.
+* A user profile shall display the username of the user.
+* A user profile shall display the name of the user if provided by the user.
+* A user profile shall display the surname of the user if provided by the user.
+* A user profile shall display the background of the user if provided by the user.
+* A user profile shall display the interests of the user if provided by the user.
+* A user profile shall display a quick biography of the user if provided by the user.
+* A signed in user shall be able to edit their profile by clicking the 'Edit Profile' button located in their own profile.
+* A signed in user shall be able to start a chat with another user by clicking the 'Start a Chat' button located in the other users profile.
+* While a signed in user is editing their profile, they shall tick 'Agree to terms and conditions' checkbox before they can press 'Update' button to update their profile.
 ## 3.11 Reports
-* A user shall be able to report the contents of a learning space if they find it offensive or off-topic. 
+* A user shall be able to report the contents of a topic post if they find it offensive or off-topic. 
 * An administrator shall be able to view the reports made by users. 
 # 4.0 Non-Functional Requirements
 * A person who signs up for the first time and has spent an hour browsing the learning spaces shall be able to perform standard leaning space operations. 
