@@ -1,11 +1,23 @@
 # 1.0 Introduction
 Co-Learn is a platform for people who get a thrill from learning and love to share a knowledge. The purpose of Co-Learn is to create an environment for learning for the sake of learning.
 # 2.0 Glossary
+* Unsigned User 
+* Existing User 
+* Learning Feed 
+* Learning Space 
+* Search Bar 
+* User Profile 
+* Explore Page 
+* Navigation Bar 
+* User Menu 
+* Topics 
+* Chats
 # 3.0 Functional Requirements
 ## 3.1 Sign Up, Sign In
 * An unsigned user shall be able to browse learning spaces. 
-* A user shall be able to register an account providing a valid e-mail and a password. 
+* An unsigned user shall be able to register an account providing a valid e-mail and a password. 
 * An existing user shall be able to login to their account using their defined e-mail and password.
+* An existing user shall be able to reset their password following directions in the login page.
 ## 3.2 Search
 * A signed in user shall be able to search for learning spaces by typing in keywords to the search bar. 
 * A signed in user shall be able to search for topics by typing in keywords to the search bar. 
@@ -55,7 +67,6 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 ## 3.9 Chats
 ## 3.10 User Profiles
 * A signed in user shall be able to edit their profile to display their interests and background. 
-* An existing user shall be able to reset their password following directions in the login page.
 ## 3.11 Reports
 * A user shall be able to report the contents of a learning space if they find it offensive or off-topic. 
 * An administrator shall be able to view the reports made by users. 
