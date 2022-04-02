@@ -50,8 +50,7 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 ## 3.8 Topics
 * When creating a topic, a user shall be able to chose between creating a forum post and creating a topic. 
 * A forum post shall display an input for a title during creation. 
-* A forum post shall display an input for content during creation. 
-* A forum post shall display an input for content during creation. 
+* A forum post shall display an input for content during creation.  
 * A forum post shall display an attachment button for multimedia for content during creation. 
 * A forum post shall display a button to submit forum post during creation. 
 * A forum post shall display an error if the title and content is left empty when clicking the submit button. 
