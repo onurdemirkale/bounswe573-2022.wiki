@@ -10,8 +10,8 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 * Navigation Bar : A bar located on top of the web application that includes search bar, shortcut to explore page, shortcut to learning spaces and a user menu.
 * Search Bar: An input bar that accepts keywords to perform searches for learning spaces and topics.
 * User Menu : A dropdown list that allows redirection to content such as the user profile, chats, settings, help page and a log out button.
-* User Profile 
-* Chats
+* User Profile : A page that contains information about the user. 
+* Chats: A private discussion between users that occurs on a separate page.
 # 3.0 Functional Requirements
 ## 3.1 Sign Up, Sign In
 * An unsigned user shall be able to browse learning spaces. 
