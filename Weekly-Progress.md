@@ -42,17 +42,25 @@
 * Duration: 3 hours
 * Type of work: Requirements engineering
 
+***
+
 * Task: Revise and update requirements
 * Duration: 2 hours
 * Type of work: Requirements engineering
+
+***
 
 * Task: Gardening GitHub
 * Duration: 30 minutes
 * Type of work: Documentation
 
+***
+
 * Task: Draw Use-Case Diagrams
 * Duration: 1 hour 30 minutes
 * Type of work: Software Design
+
+***
 
 * Task: Draw Sequence Diagrams
 * Duration: 45 Minutes
