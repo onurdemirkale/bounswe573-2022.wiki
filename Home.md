@@ -1,4 +1,4 @@
-Welcome to the bounswe573-2022 research wiki page! 
+Welcome to the bounswe573-2022 research wiki page! The purpose of this project is to develop is to create a web application for people who get a thrill from learning and sharing knowledge. The web application intends to create an environment for such like-minded people for the sake of learning.
 
 # Overview
 
