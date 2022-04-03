@@ -75,3 +75,17 @@ During the mockups and scenarios, the browsing user is accepted as signed in unl
 ### 15.0 Browse Other Users Profile
 
 ![](https://images2.imgbox.com/bb/5a/Zl6DBjBq_o.png)
+
+## Scenarios
+
+### 1.0 Scenario 1
+
+Onur is interested in brewing craft beers at home. He heard about Co-Learn and visits the website to see if there are any information on home brewing. Onur lands on the explore page but he can't make searches as he is unsigned. Onur creates an account using his e-mail address and password. After signing in using his new credentials, Onur uses the search bar to find the Craft Beer learning space. Onur reads the overview and then notices the prerequisites. After reading the prerequisites, Onur uses the material provided in the Learning Space to complete prerequisites and starts learning home brewing in depth, by solving the quizzes located inside topics and using the post feature to ask questions and communicate with people.
+
+### 2.0 Scenario 2
+
+Ahmet's most prominent hobby is to learn new stuff. He gets a thrill from learning and sharing his knowledge. He heard about the Co-Learn learning environment and he immediately browses the website to sign up using his e-mail and password. Using his new credentials, Ahmet signs in and edits his profile to reflect his background and his interests. Now that he has input keywords in his interests, once he visits the explore, he sees Learning Spaces related to his interests. Ahmet is thrilled and visits and subscribes to the Learning Spaces of his choosing. Ahmet creates regular quizzes inside the topics section to test people and share his knowledge.
+
+### 3.0 Scenario 3
+
+Eda loves to learn however she is quickly bored when she is not sharing her new found knowledge with friends. Eda signs up to Co-Learn using her username and password and then signs in using her new credentials. Eda visits a Learning Space she has encountered after signing in on the home page. Eda quickly reads the overview and prerequisites of the page however she is not interested in starting to learn the provided material yet. Instead, she presses the chat button near an active user and starts a chat with that user. Eda asks her/him questions about the Learning Space and assesses the quality of material and helpfulness of the Learning Space. Eda realizes that this Learning Space is not as active as she expected and then she switches to another Learning Space through the explore page of her liking.
