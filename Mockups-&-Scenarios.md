@@ -27,6 +27,9 @@ During the mockups and scenarios, the browsing user is accepted as signed in unl
 ![](https://images2.imgbox.com/47/a1/pukxVKRD_o.png)
 
 # 8.0 Create a Learning Spaces
+
+![](https://imgbox.com/FxjI7bDY)
+
 # 9.0 Start a Chat
 # 10.0 Chat
 # 11.0 Browse a Topic
@@ -34,9 +37,21 @@ During the mockups and scenarios, the browsing user is accepted as signed in unl
 ![](https://images2.imgbox.com/34/b9/PzlIsZ48_o.png)
 
 # 12.0 Create a Topic
+
+![](https://images2.imgbox.com/d7/4d/pEBTK02G_o.png)
+
 ## 12.1 Create a Quiz
+
+![](https://images2.imgbox.com/78/ee/heVxi3zF_o.png)
+
 ## 12.2 Create a Post
+
+![](https://images2.imgbox.com/ac/d3/MIQYCipT_o.png)
+
 # 13.0 Browse User Menu
+
+![](https://images2.imgbox.com/c8/13/GUF7qDis_o.png)
+
 # 14.0 Browse Own Profile
 
 ![](https://images2.imgbox.com/fb/e9/Le9X93Hn_o.png)
