@@ -22,9 +22,9 @@ During the mockups and scenarios, the browsing user is accepted as signed in unl
 ![](https://images2.imgbox.com/34/b9/PzlIsZ48_o.png)
 
 # 12.0 Create a Topic
-# 12.1 Create a Quiz
-# 12.2 Create a Post
+## 12.1 Create a Quiz
+## 12.2 Create a Post
 # 13.0 Browse User Menu
 # 14.0 Browse Own Profile
-# 14.1 Edit Own Profile
+## 14.1 Edit Own Profile
 # 15.0 Browse Other Users Profile
