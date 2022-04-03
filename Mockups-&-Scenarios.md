@@ -34,15 +34,15 @@ During the mockups and scenarios, the browsing user is accepted as signed in unl
 
 # 8.0 Create a Learning Spaces
 
-![](https://imgbox.com/FxjI7bDY)
+![](https://images2.imgbox.com/3c/68/tHJ6iT0V_o.png)
 
 # 9.0 Start a Chat
 
-![](https://imgbox.com/0NuUSyd4)
+![](https://images2.imgbox.com/f0/ed/0NuUSyd4_o.png)
 
 # 10.0 Chat
 
-![](https://imgbox.com/CNU1Bux6)
+![](https://images2.imgbox.com/c2/ab/CNU1Bux6_o.png)
 
 # 11.0 Browse a Topic
 
