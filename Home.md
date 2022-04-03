@@ -2,10 +2,12 @@ Welcome to the bounswe573-2022 research wiki page! The purpose of this project i
 
 # Overview
 
-1. [Mockups & Scenarios](https://github.com/Rhonur/bounswe573-2022/wiki/Mockups-&-Scenarios): Mockups and Scenarios for the web application,
+1. [Diagrams](https://github.com/Rhonur/bounswe573-2022/wiki/Diagrams): Software design diagrams.
 
-2. [Requirements](https://github.com/Rhonur/bounswe573-2022/wiki/Requirements): The requirements specification document.
+2. [Mockups & Scenarios](https://github.com/Rhonur/bounswe573-2022/wiki/Mockups-&-Scenarios): Mockups and Scenarios for the web application,
 
-3. [Research](https://github.com/Rhonur/bounswe573-2022/wiki/Research): Contains findings and lessons learned throughout this course. 
+3. [Requirements](https://github.com/Rhonur/bounswe573-2022/wiki/Requirements): The requirements specification document.
 
-4. [Weekly Progress](https://github.com/Rhonur/bounswe573-2022/wiki/Weekly-Progress): Contains progress and tasks completed throughout this semester.
+4. [Research](https://github.com/Rhonur/bounswe573-2022/wiki/Research): Contains findings and lessons learned throughout this course. 
+
+5. [Weekly Progress](https://github.com/Rhonur/bounswe573-2022/wiki/Weekly-Progress): Contains progress and tasks completed throughout this semester.
