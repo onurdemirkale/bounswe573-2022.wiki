@@ -4,15 +4,15 @@ During the mockups and scenarios, the browsing user is accepted as signed in unl
 
 ## Mockups
 
-# 1.0 Browse Application Unsigned
+### 1.0 Browse Application Unsigned
 
 ![](https://images2.imgbox.com/63/03/afgYtn2p_o.png)
 
-# 2.0 Register
+### 2.0 Register
 
 ![](https://images2.imgbox.com/e3/72/CwoIQvVr_o.png)
 
-# 3.0 Login
+### 3.0 Login
 
 ![](https://images2.imgbox.com/b4/ed/nyuZH9PK_o.png)
 
