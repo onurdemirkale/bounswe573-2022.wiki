@@ -9,7 +9,13 @@ During the mockups and scenarios, the browsing user is accepted as signed in unl
 ![](https://images2.imgbox.com/63/03/afgYtn2p_o.png)
 
 # 2.0 Register
+
+![](https://images2.imgbox.com/e3/72/CwoIQvVr_o.png)
+
 # 3.0 Login
+
+![](https://images2.imgbox.com/b4/ed/nyuZH9PK_o.png)
+
 # 4.0 Browse Learning Feed 
 
 ![](https://images2.imgbox.com/52/62/VbXqSwqe_o.png)
@@ -31,7 +37,13 @@ During the mockups and scenarios, the browsing user is accepted as signed in unl
 ![](https://imgbox.com/FxjI7bDY)
 
 # 9.0 Start a Chat
+
+![](https://imgbox.com/0NuUSyd4)
+
 # 10.0 Chat
+
+![](https://imgbox.com/CNU1Bux6)
+
 # 11.0 Browse a Topic
 
 ![](https://images2.imgbox.com/34/b9/PzlIsZ48_o.png)
@@ -57,6 +69,9 @@ During the mockups and scenarios, the browsing user is accepted as signed in unl
 ![](https://images2.imgbox.com/fb/e9/Le9X93Hn_o.png)
 
 ## 14.1 Edit Own Profile
+
+![](https://images2.imgbox.com/f4/ff/4VO1MfEb_o.png)
+
 # 15.0 Browse Other Users Profile
 
 ![](https://images2.imgbox.com/bb/5a/Zl6DBjBq_o.png)
