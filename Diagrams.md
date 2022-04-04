@@ -1,3 +1,13 @@
+# Sequence Diagrams
+
+![](https://images2.imgbox.com/60/da/pxy7jGuw_o.png)
+
+![](https://images2.imgbox.com/c1/08/XWwSY0xo_o.png)
+
+# Class Diagrams
+
+![](https://images2.imgbox.com/86/e7/gYvZJOAK_o.png)
+
 # Use-Case Diagrams
 
 ![](https://images2.imgbox.com/3f/5f/zO9vrJJ9_o.png)
@@ -15,7 +25,3 @@
 ![](https://images2.imgbox.com/2f/81/BAiLlaR0_o.png)
 
 ![](https://images2.imgbox.com/50/a3/m0sy9DEM_o.png)
-
-# Class Diagrams
-
-# Sequence Diagrams
