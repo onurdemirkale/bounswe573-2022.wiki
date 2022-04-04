@@ -6,7 +6,7 @@
 
 # Class Diagrams
 
-![](https://images2.imgbox.com/86/e7/gYvZJOAK_o.png)
+![](https://images2.imgbox.com/03/4d/0rlD3gqM_o.png)
 
 # Use-Case Diagrams
 
