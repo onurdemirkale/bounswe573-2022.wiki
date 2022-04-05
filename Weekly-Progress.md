@@ -36,7 +36,7 @@
 * Duration: 2 hours
 * Type of work: Requirements engineering
 
-## Week 5 (29.03.2022 - 03.04.2022)
+## Week 5 (29.03.2022 - 05.04.2022)
 
 * Task: Revise and update mockups
 * Duration: 3 hours
