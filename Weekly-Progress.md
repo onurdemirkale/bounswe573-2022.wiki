@@ -65,3 +65,17 @@
 * Task: Draw Sequence Diagrams
 * Duration: 45 Minutes
 * Type of work: Software Design
+
+## Week 6 (05.03.2022 - 12.04.2022)
+
+* Task: Containerized Django application and implemented Docker-Compose
+* Duration: 5 hours
+* Type of work: Development
+
+## Week 7 (12.04.2022 - 19.04.2022)
+
+## Week 8 (19.04.2022 - 26.04.2022)
+
+## Week 9 (26.04.2022 - 03.05.2022)
+
+
