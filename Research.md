@@ -92,6 +92,10 @@ Although accessing items through persistent URIs are useful, its use cases are l
 
 * It is possible to use the Django admin framework  to make a model modifiable through the admin page. The admin.py file of the application can be edited to include a model. The admin framework automatically generates a form from the specified model.
 
+## Week 6 (05.03.2022 - 12.04.2022)
+
+### Information dump on Docker and Docker-Compose
+
 ## Week 9 (26.04.2022 - 03.05.2022)
 
 ### Information dump on the Django framework
