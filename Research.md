@@ -99,3 +99,35 @@ Although accessing items through persistent URIs are useful, its use cases are l
 ## Week 9 (26.04.2022 - 03.05.2022)
 
 ### Information dump on the Django framework
+
+* The ALLOWED_HOSTS represent the host/domain names that the Django site can serve. The host names need to be specified for production. 
+
+* models.OneToOneField can be used to store the extra information that relates to a model built-in Django model. Additionally, signal receivers can be defined when employing such methods so that the related model can also be updated/created when instances are updated /created. 
+
+* ForeignKey is used to define many-to-one relationships. 
+
+* By default, Django adds an id field to each model, which is used as the primary key for that model. We can create our own primary key field by adding the keyword arg primary_key=True to a field. 
+
+* BaseCommand is the base class for creating custom Django management commands. 
+
+* self.check is a method that is available in the base command class to check if the Django app is ready. 
+
+* It is good practice to implement a wait command to wait for the database to be available before Django attempts to connect to the database to avoid unexpected crashes. 
+
+* WSGI is not very dependable for serving statistic files. Instead reverse proxy is preferred to serve static files. 
+
+* A view is a “type” of web page in the Django application that generally serves a specific function and has a specific template.  
+
+* In Django, web pages and other content are delivered by views. Each view is represented by a Python function.  Django will choose a view by examining the URL that’s requested. 
+
+* To get from a URL to a view, Django uses what are known as ‘URLconfs’. A URLconf maps URL patterns to views. 
+
+* The Django project’s TEMPLATES setting describes how Django will load and render templates.  By convention DjangoTemplates looks for a “templates” subdirectory in each of the INSTALLED_APPS. 
+
+* default.conf.tpl is an NGINX configuration file so that NGINX knows how to handle requests. 
+    * Inside this file, ‘/location’ block is used to catch any URLs that start with /static. Then they are forwarded to /vol/static as defined. 
+    * The ‘/‘ block catches everything else and forwards them to the wsgi service.  
+
+* #!/bin/sh on top of a shell script tells that we want to use a standard shell script. 
+
+* Inside the shell script, envsubst < /etc/nginx/default.conftpl > /etc/nginx/conf.d/default.conf
