@@ -81,15 +81,15 @@
 * Task: Implemented database models
 * Duration: 5 hours
 * Type of work: Development
-
+> 
 * Task: Setup environment variables
 * Duration: 1 hour
 * Type of work: Development
-
+> 
 * Task: Setup safe database connection command
 * Duration: 2 hours
 * Type of work: Development
-
+> 
 * Task: Setup reverse proxy to serve static files
 * Duration: 5 hours
 * Type of work: Development
