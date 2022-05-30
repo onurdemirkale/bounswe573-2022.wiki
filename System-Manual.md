@@ -1,6 +1,4 @@
-# System Manual
-
-## System Requirements
+# System Requirements
 
 The system only requires the installation of Docker and Docker-Compose to run the Django application locally. Both can be installed on Docker.com.
 
@@ -9,7 +7,7 @@ Requirements:
 Docker
 Docker-Compose
 
-## Running through Docker-Compose
+# Running through Docker-Compose
 
 To run the Django application through Docker-Compose, switch to the directory of the Docker-Compose file using the preferred command line tool and run the following commands:
 
@@ -27,7 +25,7 @@ docker ps
 
 This command will list all running containers and allow the user to copy the container ID.
 
-## Running using Dockerfile with an online database
+# Running using Dockerfile with an online database
 
 To run the Django application by building an image out of its current context using a Dockerfile, first create an environment variables file with the name ‘.env’. This naming convention is not a necessity however this filename is included in the gitignore file and prevents the accidental push of credentials to the GitHub repository. The contents of the environment variables file is specified in the credentials section (1.0). Once the environment variables file is included in the Docker command as demonstrated below, the environment variables are injected into the Docker container and the Django application uses these variables to connect to the database and set various Django settings.
 
